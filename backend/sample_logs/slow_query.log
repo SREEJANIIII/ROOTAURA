@@ -1,0 +1,6 @@
+2025-03-02T11:00:00Z INFO database query duration_ms=120
+2025-03-02T11:03:00Z WARNING database query duration_ms=950
+2025-03-02T11:04:00Z WARNING database query duration_ms=3200 timeout_threshold_ms=3000
+2025-03-02T11:04:02Z ERROR query timeout after 3000ms
+2025-03-02T11:04:05Z ERROR request failed route=/reports status=500
+2025-03-02T11:05:00Z ERROR query timeout after 3000ms

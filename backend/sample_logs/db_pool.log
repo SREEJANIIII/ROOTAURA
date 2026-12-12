@@ -1,0 +1,7 @@
+2025-03-02T10:00:00Z INFO Starting checkout service
+2025-03-02T10:02:00Z WARNING database pool active=48 idle=0 max=48
+2025-03-02T10:02:08Z ERROR database connection checkout timeout after 5000ms
+2025-03-02T10:02:10Z WARNING retry attempt=1 request=/api/orders
+2025-03-02T10:02:15Z ERROR database connection checkout timeout after 5000ms
+2025-03-02T10:02:19Z ERROR downstream API request failed status=503
+2025-03-02T10:03:00Z CRITICAL connection pool exhausted max=48 waiters=31

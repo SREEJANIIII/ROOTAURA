@@ -1,0 +1,7 @@
+2025-03-02T12:00:00Z INFO gateway healthy
+2025-03-02T12:01:00Z WARNING upstream latency_ms=2000
+2025-03-02T12:01:05Z ERROR upstream API failure status=502
+2025-03-02T12:01:06Z WARNING retry attempt=1 backoff_ms=0
+2025-03-02T12:01:07Z ERROR upstream API failure status=502
+2025-03-02T12:01:08Z WARNING retry attempt=2 backoff_ms=0
+2025-03-02T12:01:10Z CRITICAL retry queue saturated concurrent=800
