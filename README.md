@@ -9,13 +9,13 @@ From raw logs to root-cause intelligence. RootAura is a small incident log analy
 3. Copy `backend/.env.example` to `backend/.env`; set `GEMINI_API_KEY` for model analysis. The app runs without a key and labels its local heuristic output as `LOCAL FALLBACK`.
 4. Start the API from `backend`: `uvicorn app.main:app --reload`.
 5. In `frontend`, run `npm install` then `npm run dev`. Set `VITE_API_URL` if the API is not at `http://localhost:8000`.
-6. Run backend tests from `backend`: `pytest`.
+6. Run backend tests from `backend`: `python -m pytest` (or set `PYTHONPATH=.` on shells that do not add the working directory during test collection).
 
 Files up to 2 MB are accepted as UTF-8 `.log`/`.txt`. The API keeps request data in memory and does not persist logs. The UI shows grouped patterns, chronology, evidence, estimated token savings, and hypotheses. Confidence is qualitative, not calibrated.
 
 ## Configuration
 
-Backend environment variables: `GEMINI_API_KEY` (optional), `GEMINI_MODEL` (defaults to `gemini-2.5-flash`), `CORS_ORIGINS` (comma-separated exact frontend origins), and `MAX_LOG_BYTES` (default 2,000,000). Frontend `VITE_API_URL` is a public API base URL, never a secret.
+Backend environment variables: `GEMINI_API_KEY` (optional), `GEMINI_MODEL` (defaults to `gemini-3.5-flash-lite`), `CORS_ORIGINS` (comma-separated exact frontend origins), and `MAX_LOG_BYTES` (default 2,000,000). Frontend `VITE_API_URL` is a public API base URL, never a secret.
 
 ## Samples
 
