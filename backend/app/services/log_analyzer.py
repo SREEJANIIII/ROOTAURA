@@ -45,7 +45,7 @@ def preprocess(raw):
     top = sorted(groups.values(), key=lambda g: (-g["count"], g["first_seen"] or ""))[:10]
     condensed = "\n".join(f"{g['level']} x{g['count']} [{g['first_seen'] or 'unknown'}..{g['last_seen'] or 'unknown'}] {g['pattern']} | evidence: {' || '.join(g['evidence'][:2])}" for g in top)
     if not condensed: condensed = "No error patterns detected. Events:\n" + "\n".join(e["description"][:200] for e in timeline[:30])
-    return {"line_count": len(lines), "unique_error_patterns": len(groups), "timeline": timeline[:200], "patterns": top, "condensed": condensed}
+    return {"line_count": len(lines), "unique_error_patterns": len(groups), "condensed_log_count": len(top), "timeline": timeline[:200], "patterns": top, "condensed": condensed}
 
 def reduction_stats(raw, condensed):
     # Stable estimate: one token per four UTF-8 bytes, rounded up.
